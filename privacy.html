@@ -18,8 +18,8 @@
 
 <h2>During a meeting</h2>
 <ul>
-  <li><b>Sound.</b> While a meeting runs, the iPhone app streams what its microphone hears to <a href="https://soniox.com">Soniox</a>, which turns it into text. This includes everyone near the phone. The app doesn't record or save sound. Soniox says it <a href="https://docs.soniox.com/security-and-privacy">doesn't store live audio or transcripts, and doesn't train on them</a>. It logs how long each session was, under a random account number.</li>
-  <li><b>Text.</b> The recognized words, with a few sentences before them, go through our server to Claude, an AI service by <a href="https://www.anthropic.com">Anthropic</a>, which returns the translation. Our server passes them on and doesn't write them to storage. A finished translation can stay in its memory for up to 10 minutes, so that a repeated request isn't made twice.</li>
+  <li><b>Sound.</b> While a meeting runs, the iPhone app streams what its microphone hears to <a href="https://soniox.com">Soniox</a>, which turns it into text and, if you choose that in Settings, also translates it into English. This includes everyone near the phone. The app doesn't record or save sound. Soniox says it <a href="https://docs.soniox.com/security-and-privacy">doesn't store live audio or transcripts, and doesn't train on them</a>. It logs how long each session was, under a random account number.</li>
+  <li><b>Text.</b> The recognized words, with a few sentences before them and the glossary words you typed in Settings, go through our server to Claude, an AI service by <a href="https://www.anthropic.com">Anthropic</a>, which returns the translation. Our server passes them on and doesn't write them to storage. A finished translation can stay in its memory for up to 10 minutes, so that a repeated request isn't made twice.</li>
   <li><b>Reports, summaries and later translations.</b> The transcript goes to Claude the same way, when a meeting ends with a report or when you ask for one of these.</li>
   <li><b>Your Mac.</b> When the Mac app is open, the phone sends it the meeting through our server, which keeps no copy.</li>
 </ul>
@@ -32,18 +32,18 @@
 <ul>
   <li>Your email address and a scrambled (hashed) form of your password, or your GitHub id and user name if you sign in with GitHub.</li>
   <li>Which devices are signed in: only “iPhone” or “Mac”, and since when.</li>
-  <li>How much you use: listening time, amounts of text and what they cost, per day. Never what was said.</li>
+  <li>How much you use: when each listening session ended and how long it was, and per day the amount of text. Both with what they cost. Never what was said.</li>
   <li>The Claude model you picked and your monthly limit.</li>
 </ul>
 <p>The server runs at Cloudflare. Like any server it sees your internet address. It is used for a short time to stop abuse, such as guessing passwords, and isn't saved with your account.</p>
 
 <h2>Who else gets data</h2>
-<p>Only the services that make the app work: Soniox (speech to text), Anthropic (translation, summaries and reports) and Cloudflare (our server). They can process data in the United States and other countries. If you sign in with GitHub, GitHub learns that you use the app.</p>
+<p>Only the services that make the app work: Soniox (speech to text, and translation if you choose it), Anthropic (translation, summaries and reports) and Cloudflare (our server). They can process data in the United States and other countries. If you sign in with GitHub, GitHub learns that you use the app.</p>
 
 <h2>Delete your data</h2>
 <ul>
   <li><b>A meeting:</b> in the iPhone app under Settings, Saved meetings; in the Mac app with the Delete button of the meeting.</li>
-  <li><b>Your account:</b> in either app under Settings, Delete account. Your email, sign-ins and limit are removed at once. Usage totals stay, under a random number that no longer leads to you.</li>
+  <li><b>Your account:</b> in either app under Settings, Delete account. Your email, sign-ins and limit are removed at once. The records of how much was used, described above, stay for our costs, under a random number that no longer leads to you.</li>
 </ul>
 <p>You can also ask what is stored about you, or have it corrected or deleted, through the contact below.</p>
 
