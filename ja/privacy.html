@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー：Meeting Translator</title>
+<meta name="description" content="Meeting TranslatorのiPhone、Android、Mac向けアプリが、何を誰に送り、何を保存するかを説明します。">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'">
+<meta property="og:title" content="プライバシーポリシー：Meeting Translator"><meta property="og:description" content="Meeting TranslatorのiPhone、Android、Mac向けアプリが、何を誰に送り、何を保存するかを説明します。"><meta property="og:image" content="https://amaraa87.github.io/meeting-translator-site/img/share.png">
+<link rel="alternate" hreflang="en" href="https://amaraa87.github.io/meeting-translator-site/privacy.html"><link rel="alternate" hreflang="ja" href="https://amaraa87.github.io/meeting-translator-site/ja/privacy.html"><link rel="alternate" hreflang="mn" href="https://amaraa87.github.io/meeting-translator-site/mn/privacy.html"><link rel="alternate" hreflang="x-default" href="https://amaraa87.github.io/meeting-translator-site/privacy.html">
+<link rel="icon" href="../img/icon.png"><link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<header class="wrap top"><a class="name" href="./"><img src="../img/icon.png" alt="" width="30" height="30"><span>Meeting Translator</span></a><a href="./#phone">スマホ</a><a href="./#mac">Mac</a><a href="privacy.html">プライバシー</a><a href="support.html">サポート</a><nav class="lang" aria-label="言語"><a href="../privacy.html" hreflang="en" lang="en">English</a><a href="privacy.html" hreflang="ja" aria-current="page">日本語</a><a href="../mn/privacy.html" hreflang="mn" lang="mn">Монгол</a></nav></header>
+<main class="text">
+<h1>プライバシーポリシー</h1>
+<p class="date">Meeting TranslatorのiPhone、Android、Mac向けアプリが対象です。最終更新日：2026年12月17日</p>
+<p class="note">この翻訳と<a href="../privacy.html" hreflang="en">英語版</a>の内容が異なる場合は、英語版が適用されます。</p>
+<p>要点：会議の記録は私たちのサーバーではなく、あなた自身のデバイスに保存されます。字幕を作るために、音声は音声認識サービスに、テキストはAIサービスに送られます。広告、アクセス解析、トラッキングはなく、何も販売しません。</p>
+
+<h2>会議中</h2>
+<ul>
+  <li><b>音声。</b>会議中、スマホアプリはマイクが拾った音を<a href="https://soniox.com">Soniox</a>にストリーミング送信します。Sonioxはそれをテキストに変換し、英語に翻訳することもできます。スマホの近くにいる全員の声が含まれ、画面がロックされていても、別のアプリを開いていても、会議を一時停止または終了するまで送信は続きます。アプリは音声を録音も保存もしません。Sonioxが翻訳するときは、「Settings」で入力した用語集の単語もSonioxに渡ります。Sonioxは、<a href="https://docs.soniox.com/security-and-privacy">ライブ音声や文字起こしを保存せず、学習にも使わない</a>としています。Sonioxは各セッションの長さを、ランダムなアカウント番号のもとで記録します。</li>
+  <li><b>テキスト。</b>認識された言葉は、その前の数文と「Settings」で入力した用語集の単語とともに、私たちのサーバーを経由して、<a href="https://www.anthropic.com">Anthropic</a>のAIサービスであるClaudeに送られ、翻訳が返ってきます。私たちのサーバーはこれを中継し、ストレージには書き込みません。同じリクエストを二度行わないよう、完成した翻訳はサーバーのメモリーに最大10分間残ることがあります。</li>
+  <li><b>レポート、要約、後からの翻訳。</b>文字起こしは同じ方法でClaudeに送られます。送られるのは、会議がレポート付きで終了したとき、これらのいずれかを求めたとき、そしてMacアプリを開いた状態で会議が進んでいる間は、Macに表示する、ここまでの話し合いの要約のために最短90秒ごとです（MacアプリのAuto-updateボタンでオフにできます）。</li>
+  <li><b>Mac。</b>Macアプリを開いている間、スマホは私たちのサーバーを通じて会議をMacに送ります。サーバーはコピーを保持しません。</li>
+</ul>
+<p>Anthropicは、<a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">受け取ったデータと返したデータを30日以内に削除します</a>。ただし、法律上より長く保持する必要がある場合や、不正利用に対処する場合を除きます。また、それらをモデルの学習には使いません。</p>
+
+<h2>デバイスに保存されるもの</h2>
+<p>文字起こし、翻訳、レポート、要約は、スマホのアプリと、Macを使う場合はMacのアプリに保存されます。削除するまで残ります。一方のデバイスで会議を削除しても、もう一方のデバイスのコピーは残ります。</p>
+
+<h2>私たちのサーバーが保持するもの</h2>
+<ul>
+  <li>メールアドレスと、パスワードをハッシュ化（変換）したもの。Apple、Google、Microsoft、GitHubでサインインした場合は、そのサービスでのIDと、メールアドレスまたはユーザー名。Appleからは、本来のアドレスの代わりにプライベートリレー用のアドレスが届くことがあります。これらのサービスのパスワードを私たちが受け取ることはありません。Appleからは、この連携を解除するためだけに使えるキーも保持します。</li>
+  <li>サインインしているデバイス：「iPhone」「Android phone」「Mac」の区別と、いつからかのみです。</li>
+  <li>利用量：聞き取りセッションごとの終了時刻と長さ、そして1日ごと・Claudeモデルごとのテキスト量。どちらもかかった費用とあわせて記録します。話された内容は一切含みません。</li>
+  <li>選択したClaudeモデルと、月間の上限。</li>
+</ul>
+<p>サーバーはCloudflare上で動いています。どのサーバーとも同じく、あなたのIPアドレスが見えます。IPアドレスはパスワードの推測などの不正を防ぐために短時間使われ、アカウントと一緒に保存されることはありません。</p>
+
+<h2>ほかにデータを受け取る相手</h2>
+<p>アプリを動かすためのサービスだけです。Soniox（音声のテキスト化と、ライブ字幕の英語への翻訳）、Anthropic（翻訳、要約、レポート）、Cloudflare（私たちのサーバー）。これらは米国やその他の国でデータを処理することがあります。Apple、Google、Microsoft、GitHubでサインインした場合、その会社はあなたがこのアプリを使っていることを知ります。</p>
+
+<h2>データの削除</h2>
+<ul>
+  <li><b>会議：</b>スマホアプリでは「Settings」の「Saved meetings」から、Macアプリではその会議の「Delete」ボタンで削除します。</li>
+  <li><b>アカウント：</b>どのアプリでも「Settings」の「Delete account」から、または<a href="delete-account.html">アプリを使わずに</a>削除できます。メールアドレス、サインイン情報、上限はすぐに削除されます。アプリで削除した場合、Appleでのサインインも、Appleが応答すればApple側で解除されます。Appleアカウントの設定にMeeting Translatorがまだ表示されている場合は、そこで削除してください。上で説明した利用量の記録は、費用管理のために、あなたとは結び付かなくなったランダムな番号のもとで残ります。</li>
+</ul>
+<p>保存されている情報の確認、訂正、削除も、下記の連絡先から依頼できます。</p>
+
+<h2>同じ部屋にいるほかの人</h2>
+<p>アプリがいつ聞き取るかは、あなたが決めます。使う前に全員に伝えて同意を得てください。また、法律と職場のルールに従ってください。</p>
+
+<h2>お子様について</h2>
+<p>このアプリは仕事の会議のために作られています。13歳未満のお子様向けではなく、お子様に関するデータを知りながら保持することもありません。</p>
+
+<h2>変更とお問い合わせ</h2>
+<p>このポリシーを変更した場合は、新しい内容と日付をこのページに掲載します。ご質問やご依頼は<a href="https://github.com/amaraa87/meeting-translator-site/issues">GitHubでお寄せください</a>。GitHubのメッセージは公開されるため、個人的な内容は書かないでください。別の連絡方法をご相談します。</p>
+</main>
+<footer class="wrap foot"><span>Meeting Translator</span><a href="privacy.html">プライバシーポリシー</a><a href="support.html">サポート</a><a href="https://github.com/amaraa87/meeting-translator-site">GitHub</a></footer>
+</body>
+</html>

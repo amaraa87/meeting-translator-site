@@ -29,6 +29,8 @@ p { text-wrap: pretty; }
 .top .name img { width: 30px; height: 30px; border-radius: 7px; }
 .top a:not(.name) { color: var(--soft); text-decoration: none; }
 .top a:not(.name):hover { color: var(--text); text-decoration: underline; }
+.top .lang { display: flex; gap: 12px; padding-left: 22px; border-left: 1px solid var(--line); }
+.top .lang a[aria-current] { color: var(--text); font-weight: 650; }
 
 .hero { display: grid; gap: 30px; padding: clamp(36px, 7vw, 84px) 0 clamp(44px, 7vw, 84px); }
 .hero p.sub { max-width: 40rem; font-size: clamp(18px, 2vw, 21px); line-height: 1.5; color: var(--soft); }
@@ -78,7 +80,9 @@ video { display: block; max-width: 100%; height: auto; }
 .text :is(p, ul, ol) { margin-top: 12px; }
 .text ul, .text ol { padding-left: 22px; }
 .text li { margin-top: 6px; }
-.text .date { color: var(--soft); }
+.text :is(.date, .note) { color: var(--soft); }
 @media (max-width: 700px) { .split { grid-template-columns: minmax(0, 1fr); } .split video { width: min(300px, 100%); margin-inline: auto; } }
-@media (max-width: 560px) { .top { gap: 16px; } .top .name span { display: none; } }
+/* The language links get their own row where they would crowd the header. */
+@media (max-width: 800px) { .top { flex-wrap: wrap; row-gap: 4px; } .top .lang { flex-basis: 100%; justify-content: flex-end; padding-left: 0; border-left: 0; font-size: 14.5px; } }
+@media (max-width: 560px) { .top { column-gap: 16px; } .top .name span { display: none; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
