@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Meeting Translator: live captions for Japanese and English meetings</title>
-<meta name="description" content="Put your iPhone on the table and read the meeting in English, Japanese or Mongolian while people talk. With a Mac app.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'">
-<meta property="og:title" content="Meeting Translator: live captions for Japanese and English meetings"><meta property="og:description" content="Put your iPhone on the table and read the meeting in English, Japanese or Mongolian while people talk. With a Mac app."><meta property="og:image" content="https://amaraa87.github.io/meeting-translator-site/img/share.png">
+<meta name="description" content="Put your phone on the table and read the meeting in English, Japanese or Mongolian while people talk. With a Mac app.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'">
+<meta property="og:title" content="Meeting Translator: live captions for Japanese and English meetings"><meta property="og:description" content="Put your phone on the table and read the meeting in English, Japanese or Mongolian while people talk. With a Mac app."><meta property="og:image" content="https://amaraa87.github.io/meeting-translator-site/img/share.png">
 <link rel="icon" href="img/icon.png"><link rel="stylesheet" href="site.css"><script type="module" src="caption.js"></script>
 </head>
 <body>
-<header class="wrap top"><a class="name" href="./"><img src="img/icon.png" alt="" width="30" height="30"><span>Meeting Translator</span></a><a href="./#mac">Mac app</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></header>
+<header class="wrap top"><a class="name" href="./"><img src="img/icon.png" alt="" width="30" height="30"><span>Meeting Translator</span></a><a href="./#phone">Phone</a><a href="./#mac">Mac</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></header>
 <main>
 <div class="wrap hero">
   <h1>Follow the meeting in your own language</h1>
-  <p class="sub">Put your iPhone on the table. It listens to people speaking Japanese and English, and you read along in English, Japanese or Mongolian while they talk.</p>
-  <div class="get"><a class="button" href="https://github.com/amaraa87/meeting-translator-site/releases/latest/download/Meeting-Translator.dmg">Download for Mac</a><small>Needs a Mac with Apple silicon. The iPhone and Android apps are not in the stores yet.</small></div>
+  <p class="sub">Put your phone on the table. It listens to people speaking Japanese and English, and you read along in English, Japanese or Mongolian while they talk.</p>
+  <div class="get"><a class="button" href="https://github.com/amaraa87/meeting-translator-site/releases/latest/download/Meeting-Translator.dmg">Download for Mac</a><a class="soon" href="#phone">iPhone <span>coming soon</span></a><a class="soon" href="#phone">Android <span>coming soon</span></a><small>The Mac app needs Apple silicon, and the phone app to listen.</small></div>
   <div class="caption">
     <p class="who">Speaker 3</p>
     <p class="said" lang="ja">それなら、木曜日に公開できそうですね。</p>
@@ -23,6 +23,19 @@
     <div class="langs" role="group" aria-label="Caption language"><button value="en" aria-pressed="true">English</button><button value="ja" aria-pressed="false" lang="ja">日本語</button><button value="mn" aria-pressed="false" lang="mn">Монгол</button></div>
   </div>
 </div>
+
+<section class="wrap part split" id="phone">
+  <div>
+    <h2>The phone app is coming soon</h2>
+    <p>The phone does the listening. The film shows the app’s real screens with an invented meeting.</p>
+    <dl>
+      <dt>iPhone</dt><dd>Coming soon to the App Store. For iOS 17 or later.</dd>
+      <dt>Android</dt><dd>Coming soon to Google Play. For Android 10 or later.</dd>
+    </dl>
+    <p>The store links will be here when the apps are out. Until then, see <a href="#how">how it works</a> or <a href="https://github.com/amaraa87/meeting-translator-site/issues">ask a question on GitHub</a>.</p>
+  </div>
+  <video controls muted playsinline preload="none" poster="img/film-phone.webp" width="620" height="1344" aria-label="Film of the phone app, 29 seconds without sound: Japanese speech as English captions, English speech as Japanese captions, Mongolian captions, and the report after the meeting"><source src="film/phone.mp4" type="video/mp4"></video>
+</section>
 
 <section class="wrap part" id="how">
   <h2>From the first sentence to the report</h2>
@@ -36,7 +49,7 @@
 <section class="wrap part" id="mac">
   <h2>The same meeting, large on your Mac</h2>
   <p>The phone stays on the table and the Mac shows every line as it is spoken, with the original words underneath.</p>
-  <picture class="mac"><source srcset="img/mac-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/mac-light.webp" alt="Mac app with captions on the left and a summary with goal, discussion and next steps on the right" width="1770" height="1140" loading="lazy"></picture>
+  <video class="mac" autoplay loop controls muted playsinline poster="img/film-mac.webp" width="1616" height="880" aria-label="Film, 12 seconds without sound: each line appears on the iPhone and on the Mac at the same time, then the Mac writes a summary"><source src="film/mac.mp4" type="video/mp4"></video>
   <div class="list">
     <div><h3>A summary when you want one</h3><p>The discussion so far, or only the past two minutes. Pick the language and press Generate.</p></div>
     <div><h3>Old meetings, in any of the languages</h3><p>Transcripts and reports arrive from the phone. Each translation is made once and kept.</p></div>
@@ -62,7 +75,7 @@
   <h2>Start</h2>
   <div class="list">
     <div><h3>Open the Mac app</h3><p>Open the downloaded file and drag Meeting Translator into Applications.</p></div>
-    <div><h3>Create an account</h3><p>An email and a password. New accounts are approved by hand for now, so there can be a wait before you can translate.</p></div>
+    <div><h3>Create an account</h3><p>Use Google, GitHub, or an email and a password. New accounts are approved by hand for now, so there can be a wait before you can translate.</p></div>
     <div><h3>Tell the room</h3><p>Ask everyone before you caption a meeting, and follow your workplace's rules.</p></div>
   </div>
 </section>
