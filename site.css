@@ -50,6 +50,7 @@ p { text-wrap: pretty; }
 .caption .said { margin-top: 4px; color: #aab3c6; font-size: clamp(17px, 2vw, 22px); }
 .caption .line { min-height: 2.5em; margin-top: 8px; font-size: clamp(25px, 4.3vw, 48px); font-weight: 700; line-height: 1.22; letter-spacing: -.02em; }
 .caption .langs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.caption .note { margin: 14px 0 0; font-size: 14px; opacity: .75; }
 .caption button { font: inherit; font-size: 16px; padding: 7px 16px; border: 0; border-radius: 10px; background: #262e3d; color: #cdd4e2; cursor: pointer; }
 .caption button:hover { background: #323c4f; }
 .caption button[aria-pressed="true"] { background: #fff; color: #121724; font-weight: 650; }
