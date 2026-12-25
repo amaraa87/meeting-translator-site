@@ -37,9 +37,6 @@ p { text-wrap: pretty; }
 .get { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
 .button { display: inline-flex; padding: 13px 24px; border-radius: 14px; background: var(--fill); color: #fff; font-weight: 650; text-decoration: none; }
 .button:hover { background: #084da9; }
-.soon { padding: 11px 18px; border: 2px solid var(--line); border-radius: 14px; color: var(--text); font-weight: 650; text-decoration: none; }
-.soon:hover { border-color: var(--blue); }
-.soon span { margin-left: 4px; color: var(--soft); font-weight: 400; }
 .get small { flex-basis: 100%; font-size: 15px; color: var(--soft); }
 
 .caption { position: relative; margin-top: clamp(8px, 2vw, 26px); padding: clamp(30px, 5vw, 58px) clamp(34px, 7vw, 96px); background: #121724; color: #fff; border-radius: 0; }
